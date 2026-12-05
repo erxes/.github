@@ -1,15 +1,19 @@
 <a href="https://erxes.io/" target="_blank"><img src="https://erxes-docs.s3.us-west-2.amazonaws.com/xos.jpeg" width="100%" alt="erxes: Free and open fair-code licensed experience operating system (XOS)">
 </a>
 
-### Hello 👋
+### Hello from erxes 👋
 
-<p align="left">Welcome to erxes, the source available experience management infrastructure.</p>
+<p align="left">erxes is an AI-native, source-available enterprise experience OS (XOS) where people work alongside AI assistants, AI agents, and AI employees.</p>
 
-Pioneering the future of experiences through XOS (Experience Operating System), a term coined by us. erxes serves as an alternative to the combined functionalities of Hubspot (CRM & Marketing automation) and Qualtrics (Experience management). We aim to redefine business growth by providing unparalleled value to our community. Join us on this transformative journey!
+We coined the term Experience Operating System to describe what we’re building: one modular platform that connects customer, employee, and stakeholder experiences.
 
-Achieving growth and unity within your company is possible with erxes
+erxes brings the CRM and marketing automation capabilities of tools like HubSpot together with the experience management capabilities of platforms like Qualtrics. Teams can connect what they learn from customers, employees, and partners to the work that follows.
 
-- <a href="https://github.com/erxes/erxes" target="_blank" > **erxes**</a> - erxes codebase 
+People work alongside AI at three levels. AI assistants help individuals find answers and decide what to do next. AI agents carry out defined workflows. AI employees own recurring responsibilities, with people setting priorities and reviewing results.
+
+
+
+- <a href="https://github.com/erxes/erxes" target="_blank" > **Take a look at erxes XOS →**</a> - erxes codebase 
 - <a href="https://erxes.io/docs" target="_blank" > **erxes Docker**</a> - erxes containerized  
 
 <a href="https://github.com/orgs/erxes/repositories" target="_blank" >**See more repositories**</a>
